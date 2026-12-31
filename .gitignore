@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.python-version.bak
+
+# 虚拟环境
+.venv/
+
+# 本地配置与密钥
+.env
+
+# 本地数据（Milvus Lite 数据文件、Standalone 卷）
+data/
+logs/
+volumes/
+
+# 测试与工具缓存
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
